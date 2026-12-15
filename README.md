@@ -1,8 +1,14 @@
-# Anime Production Skill for Claude Code
+# Anime Production Skill for Claude Code — Drawn, Frame by Frame
 
-A Claude Code skill that turns Claude into an anime production lead: story lock, character reference sheets, 10-second clip scripts, frame-chained clip generation, stitching (1080p 10-bit master + playable H.264 copy), Instagram Reels parts, and publishing packages for YouTube / Dailymotion / Instagram.
+A Claude Code skill that turns Claude into a professional Japanese anime studio animator: **every frame is drawn digitally, frame by frame — never AI video generation.**
 
-Built from the real production workflow of **Velora Studios** (ONE CINDER anime series).
+The full studio pipeline: story lock (kikaku), character model sheets, storyboard (e-konte), layout, key animation (genga), in-betweens (douga), cleanup and cel coloring (shiage), painted backgrounds (bijutsu), compositing (satsuei), lip-sync, and publishing packages for YouTube / Dailymotion / Instagram.
+
+Core law: the character design never changes between frames. Every drawing is checked against the locked model sheet (onion-skin, overlay, line test); a frame that drifts is rejected and redrawn. Give it one word or idea and it expands it into a full drawn production.
+
+Drawing happens with free tools on your PC — OpenToonz, Krita, Blender Grease Pencil — or vector frames drawn by code (SVG → PNG sequence → ffmpeg).
+
+Built from the real production workflow of **Velora Studios** (ONE CINDER anime series), redesigned to the owner's spec: real drawn anime, like a studio makes it.
 
 ## Install
 
@@ -11,7 +17,7 @@ Copy the skill folder into your Claude Code skills directory:
 - All projects: `~/.claude/skills/anime-production/` (Windows: `C:\Users\<you>\.claude\skills\anime-production\`)
 - One project: `<project>/.claude/skills/anime-production/`
 
-Then ask Claude Code naturally ("make episode 1 of my anime") or invoke `/anime-production`.
+Then ask Claude Code naturally ("animate a boy catching a falling star") or invoke `/anime-production`.
 
 ## Layout
 
